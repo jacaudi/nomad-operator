@@ -1,6 +1,6 @@
 dependencies:
 - name: common
   repository: https://bjw-s-labs.github.io/helm-charts/
-  version: 5.0.1
-digest: sha256:754f21ee6fca6dc4a85e91384ff0b919b715234d764ef344bd3bbe93414275d3
-generated: "2026-07-19T00:00:00Z"
+  version: 5.5.2
+digest: sha256:5fb7e3b90c66f08501dceef651f0ef1cecbd5186fa8accc32bced5aebf25f6cc
+generated: "2026-12-28T16:20:20.799741391Z"
